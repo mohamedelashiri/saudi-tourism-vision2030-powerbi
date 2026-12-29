@@ -1,4 +1,4 @@
-# 🇸🇦 Saudi Arabia Tourism & Vision 2030
+# Saudi Arabia Tourism & Vision 2030
 
 **From 3.5M to 29.7M inbound visits in three years. What is driving the boom, and how much does the economy gain?**
 
